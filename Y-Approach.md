@@ -1,0 +1,10 @@
+# Resources
+
+- [HSR Slides](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/1-lecture-slides/ZIO-AA2018-W3SolutionStrategyADv101p.pdf)
+- [HSR Factsheet](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/2-lecture-script/lesson3-as/ZIO-ADAndADCapturingFactSheet.pdf)
+- [HSR Exercise](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/3-exercises/ZIO-AppArch-ExerciseWeek3.pdf)
+- [e-adr](https://github.com/adr/e-adr) - "Architectural Decisions Records embedded in Java code"
+- [Documenting Architecture Decisions](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions) blogpost
+- [Markdown Architectural Decision Records](https://github.com/adr/madr)
+- [IEEE/InfoQ Article](https://www.infoq.com/articles/sustainable-architectural-design-decisions): Sustainable Architectural Design Decisions (Zimmermann et al)
+- [SATURN presentation](https://resources.sei.cmu.edu/library/asset-view.cfm?assetID=22132)
