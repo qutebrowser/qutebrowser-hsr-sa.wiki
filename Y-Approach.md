@@ -8,3 +8,4 @@
 - [Markdown Architectural Decision Records](https://github.com/adr/madr)
 - [IEEE/InfoQ Article](https://www.infoq.com/articles/sustainable-architectural-design-decisions): Sustainable Architectural Design Decisions (Zimmermann et al)
 - [SATURN presentation](https://resources.sei.cmu.edu/library/asset-view.cfm?assetID=22132)
+- IFS: [Method Selection and Tailoring Guide](https://www.ifs.hsr.ch/index.php?id=13195&L=4)
