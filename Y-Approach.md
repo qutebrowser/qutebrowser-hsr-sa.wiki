@@ -1,6 +1,6 @@
 # Resources
 
-- [HSR Slides](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/1-lecture-slides/ZIO-AA2018-W3SolutionStrategyADv101p.pdf)
+- [HSR Slides](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/1-lecture-slides/ZIO-AA2018-W3SolutionStrategyADv101p.pdf) (26/27)
 - [HSR Factsheet](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/2-lecture-script/lesson3-as/ZIO-ADAndADCapturingFactSheet.pdf)
 - [HSR Exercise](https://skripte.hsr.ch/Informatik/Fachbereich/Application_Architecture/AppArch/2018/3-exercises/ZIO-AppArch-ExerciseWeek3.pdf)
 - [e-adr](https://github.com/adr/e-adr) - "Architectural Decisions Records embedded in Java code"
